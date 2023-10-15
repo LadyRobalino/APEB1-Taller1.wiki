@@ -4,26 +4,26 @@ DATOS ACADÉMICOS
 
 > Estudiante: Leydi Robalino
 
-1. INSTALACION DEL LENGUAJE DE ALTO NIVEL: JAVA
+1. INSTALACIÓN DEL LENGUAJE DE ALTO NIVEL: JAVA
 
 *Descargamos el JDK del [Repositorio Oracle](https://www.oracle.com/java/technologies/downloads/)
 
 
 
-1.1
+° Primero abrimos el sitio oficial para comenzar la descarga:
 ![](https://github.com/LadyRobalino/APEB1-Taller1/blob/main/Captura%20java%201.PNG?raw=true)
 
 
-1.2
+° Aceptamos los cambios para que inicie el proceso de instalación:
 ![](https://github.com/LadyRobalino/APEB1-Taller1/blob/main/Captura%20java%202.jpg?raw=true)
 
 
-1.3
+° Comenzamos con la descarga:
 
 ![](https://github.com/LadyRobalino/APEB1-Taller1/blob/main/Captura%20java%203.PNG?raw=true)
 
 
-1.4
+° Una vez terminado el proceso, finalizamos:
 
 ![](https://github.com/LadyRobalino/APEB1-Taller1/blob/main/Captura%20java%204.PNG?raw=true)
 
@@ -31,22 +31,28 @@ DATOS ACADÉMICOS
 
 
 
+
+
 *Instalar el NetBeans del [IDE](https://netbeans.apache.org/download/index.html)
 
-2.1
+° Una vez entrado al sitio de descarga, aceptamos los cambios:
 ![](https://github.com/LadyRobalino/APEB1-Taller1/blob/main/Captura%20ide%201.PNG?raw=true)
 
-2.2
+° Configuramos para empezar la descarga:
 
 ![](https://github.com/LadyRobalino/APEB1-Taller1/blob/main/Captura%20ide%202.PNG?raw=true)
 
 
-2.3
+° Ya terminada lo cerramos:
+
+![](https://github.com/LadyRobalino/APEB1-Taller1/blob/main/Captura%20ide%203.PNG?raw=true)
 
 
 
 
- PRUEBAS DE FUNCIONALIDAD: Java y NetBeans
+
+
+_PRUEBAS DE FUNCIONALIDAD: Java y NetBeans
 
 ![](https://github.com/LadyRobalino/APEB1-Taller1/blob/main/Captura%20ide%204.PNG?raw=true)
 
