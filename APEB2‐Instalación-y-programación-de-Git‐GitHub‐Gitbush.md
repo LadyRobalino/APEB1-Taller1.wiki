@@ -12,6 +12,7 @@
 
 # Una vez ejecutado procedemos con la CONFIGURACIÓN BÁSICA=
 
+
 ## Ahora iniciamos con la programación:
 
 # 1. Clonamos el repositorio en nuestras máquinas personales=
