@@ -12,6 +12,8 @@
 
 # Una vez ejecutado procedemos con la CONFIGURACIÓN BÁSICA=
 
+![](https://github.com/LadyRobalino/APEB1-Taller1/blob/main/config%20basica%201.PNG?raw=true)
+
 
 ## Ahora iniciamos con la programación:
 
